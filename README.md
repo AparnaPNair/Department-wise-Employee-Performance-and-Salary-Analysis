@@ -1,6 +1,6 @@
-# Department-wise-Employee-Performance-and-Salary-Analysis
+# 📊 Department-wise Employee Performance and Salary Analysis
 
-## Project Overview
+## 📌 Project Overview
 
 This project focuses on analysing employee data to understand department-wise performance, salary trends, work experience, attendance, and job satisfaction using Python.
 
@@ -8,15 +8,15 @@ The project uses an uncleaned HR dataset containing 3,500 employee records and 1
 
 The main objective is to clean and preprocess the dataset and perform Exploratory Data Analysis (EDA) to identify meaningful insights that support data-driven HR decisions.
 
-## Dataset Overview
+## 📂 Dataset Overview
 
 - **Domain:** Human Resources (HR Analytics)
 - **Original Records:** 3,500
 - **Final Cleaned Records:** 3,465
 - **Total Columns:** 18
-- **Data Format:** CSV (original), Excel (cleaned)
+- **Data Format:** CSV (Original), Excel (Cleaned)
 
-### Key Attributes
+### 📋 Key Attributes
 
 - Employee Details
 - Age and Gender
@@ -32,7 +32,7 @@ The main objective is to clean and preprocess the dataset and perform Explorator
 - Employment Status
 - Education Level
 
-## Project Objectives
+## 🎯 Project Objectives
 
 - Understand and explore the HR dataset.
 - Identify and handle missing values and duplicate records.
@@ -45,23 +45,23 @@ The main objective is to clean and preprocess the dataset and perform Explorator
 - Analyse attendance, training, and job satisfaction trends.
 - Generate meaningful insights using Python visualizations.
 
-## Tools and Technologies
+## 🛠️ Tools and Technologies
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+- 🐍 Python
+- 🐼 Pandas
+- 🔢 NumPy
+- 📊 Matplotlib
+- 📈 Seaborn
+- 📓 Jupyter Notebook
 
-## Project Workflow
+## 🔄 Project Workflow
 
-### 1. Data Loading and Exploration
+### 1️⃣ Data Loading and Exploration
 - Imported the required Python libraries.
 - Loaded the HR dataset using Pandas.
 - Examined dataset structure, columns, data types, and statistical summaries.
 
-### 2. Data Cleaning and Preprocessing
+### 2️⃣ Data Cleaning and Preprocessing
 - Handled missing values using suitable imputation techniques.
 - Removed duplicate records.
 - Standardized inconsistent categorical values.
@@ -69,24 +69,24 @@ The main objective is to clean and preprocess the dataset and perform Explorator
 - Investigated unusual numerical values.
 - Identified and handled invalid outliers while retaining valid extreme values.
 
-### 3. Exploratory Data Analysis (EDA)
+### 3️⃣ Exploratory Data Analysis (EDA)
 - Analysed employee distribution across departments.
 - Examined salary and bonus trends.
 - Explored employee experience and performance.
 - Analysed attendance and job satisfaction.
 - Created visualizations to identify patterns and trends.
 
-## Data Cleaning Results
+## 📊 Data Cleaning Results
 
 | Description | Records |
 |---|---:|
 | Original Dataset | 3,500 |
 | Cleaned Dataset | 3,465 |
-| Columns | 18 |
+| Total Columns | 18 |
 
 The cleaned dataset was validated for missing values, duplicate records, data types, and consistency.
 
-## Repository Structure
+## 📁 Repository Structure
 
 ```text
 hr-employee-performance-salary-analysis/
@@ -100,7 +100,7 @@ hr-employee-performance-salary-analysis/
 └── README.md
 ```
 
-## Expected Outcomes
+## 💡 Expected Outcomes
 
 - Improved understanding of HR data quality and preprocessing.
 - Insights into department-wise employee performance.
@@ -108,12 +108,14 @@ hr-employee-performance-salary-analysis/
 - Identification of employee attendance and satisfaction trends.
 - Meaningful visualizations to support HR analysis.
 
-## Conclusion
+## 📝 Conclusion
 
 This project demonstrates the application of Python for HR data cleaning, preprocessing, and analysis. It transforms raw employee data into a structured dataset that can be used to explore workforce trends and support data-driven decision-making.
 
 ---
 
-**Project Domain:** HR Analytics  
-**Developed Using:** Python  
-**Project Type:** Data Analytics
+## 👩‍💻 Project Information
+
+- **Project Domain:** HR Analytics
+- **Developed Using:** Python
+- **Project Type:** Data Analytics
