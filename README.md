@@ -2,120 +2,193 @@
 
 ## 📌 Project Overview
 
-This project focuses on analysing employee data to understand department-wise performance, salary trends, work experience, attendance, and job satisfaction using Python.
+This project focuses on analysing employee data to understand workforce distribution, salary patterns, employee performance, job satisfaction, attendance, and training activities across different departments.
 
-The project uses an uncleaned HR dataset containing 3,500 employee records and 18 columns. The dataset includes real-world data quality issues such as missing values, duplicate records, inconsistent categories, incorrect data types, invalid dates, and unusual numerical values.
-
-The main objective is to clean and preprocess the dataset and perform Exploratory Data Analysis (EDA) to identify meaningful insights that support data-driven HR decisions.
-
-## 📂 Dataset Overview
-
-- **Domain:** Human Resources (HR Analytics)
-- **Original Records:** 3,500
-- **Final Cleaned Records:** 3,465
-- **Total Columns:** 18
-- **Data Format:** CSV (Original), Excel (Cleaned)
-
-### 📋 Key Attributes
-
-- Employee Details
-- Age and Gender
-- Department and Job Role
-- City
-- Monthly Salary and Annual Bonus
-- Joining Date and Experience
-- Performance Rating
-- Attendance Percentage
-- Overtime Hours
-- Training Hours
-- Job Satisfaction
-- Employment Status
-- Education Level
+Using Python and its data analysis libraries, the project explores HR data, performs data cleaning and preprocessing, creates meaningful features, and identifies patterns through statistical analysis and interactive visualizations.
 
 ## 🎯 Project Objectives
 
-- Understand and explore the HR dataset.
-- Identify and handle missing values and duplicate records.
-- Standardize inconsistent categorical values.
-- Convert columns into appropriate data types.
-- Identify and handle invalid numerical values and outliers.
-- Analyse department-wise employee performance.
-- Explore salary and bonus distribution.
-- Examine the relationship between experience and salary.
-- Analyse attendance, training, and job satisfaction trends.
-- Generate meaningful insights using Python visualizations.
+- Analyse employee distribution across departments and gender categories.
+- Compare average salaries across departments and experience levels.
+- Understand the relationship between employee experience and salary.
+- Examine employee performance and job satisfaction across departments.
+- Analyse attendance and overtime patterns.
+- Explore employee training hours and performance ratings.
+- Identify workforce joining trends over the years.
+- Present meaningful HR insights through data visualizations.
+
+## 📂 Dataset Information
+
+| Details | Description |
+|---|---|
+| Dataset Domain | Human Resources (HR Analytics) |
+| Original Records | 3,500 |
+| Original Columns | 18 |
+| Final Records | 3,465 |
+| Final Columns | 21 |
+| File Format | CSV / Excel |
+
+The dataset contains employee information, including:
+
+- Employee details
+- Age and gender
+- Department and job role
+- Monthly salary and annual bonus
+- Joining date and experience
+- Performance rating
+- Attendance percentage
+- Overtime and training hours
+- Job satisfaction
+- Employment status
+- Education level
+
+The original dataset included real-world data quality issues such as missing values, duplicate records, inconsistent categories, invalid dates, incorrect data types, and unusual numerical values.
 
 ## 🛠️ Tools and Technologies
 
-- 🐍 Python
-- 🐼 Pandas
-- 🔢 NumPy
-- 📊 Matplotlib
-- 📈 Seaborn
-- 📓 Jupyter Notebook
+| Tool / Library | Purpose |
+|---|---|
+| Python | Programming and data analysis |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Plotly | Interactive visualizations |
+| Jupyter Notebook | Development environment |
 
-## 🔄 Project Workflow
+## 🧹 Data Cleaning and Preprocessing
 
-### 1️⃣ Data Loading and Exploration
-- Imported the required Python libraries.
-- Loaded the HR dataset using Pandas.
-- Examined dataset structure, columns, data types, and statistical summaries.
+The following data cleaning activities were performed:
 
-### 2️⃣ Data Cleaning and Preprocessing
-- Handled missing values using suitable imputation techniques.
-- Removed duplicate records.
-- Standardized inconsistent categorical values.
-- Corrected data types and date formats.
-- Investigated unusual numerical values.
-- Identified and handled invalid outliers while retaining valid extreme values.
+- Inspected dataset structure, shape, columns, and data types.
+- Identified and handled duplicate records.
+- Standardized inconsistent categorical values such as Gender and Department.
+- Cleaned salary values by removing currency symbols, commas, and invalid text entries.
+- Converted columns into appropriate data types.
+- Standardized and converted joining dates into datetime format.
+- Identified and investigated unusual numerical values using the IQR method.
+- Handled missing values using suitable imputation methods.
+- Validated the cleaned dataset to ensure data consistency.
 
-### 3️⃣ Exploratory Data Analysis (EDA)
-- Analysed employee distribution across departments.
-- Examined salary and bonus trends.
-- Explored employee experience and performance.
-- Analysed attendance and job satisfaction.
-- Created visualizations to identify patterns and trends.
+## ⚙️ Feature Engineering
 
-## 📊 Data Cleaning Results
+Created three additional columns to support further analysis:
 
-| Description | Records |
-|---|---:|
-| Original Dataset | 3,500 |
-| Cleaned Dataset | 3,465 |
-| Total Columns | 18 |
+| New Column | Description |
+|---|---|
+| Joining_Year | Extracted the joining year from Joining_Date |
+| Experience_Level | Categorized employees as Fresher, Junior, Mid-Level, and Senior |
+| Salary_Range | Grouped employees into Low, Lower-Middle, Upper-Middle, and High salary categories |
 
-The cleaned dataset was validated for missing values, duplicate records, data types, and consistency.
+## 📈 Exploratory Data Analysis (EDA)
 
-## 📁 Repository Structure
+EDA was performed using statistical methods and visualizations to identify patterns and relationships in the HR dataset.
+
+### 1️⃣ Univariate Analysis
+
+Examined individual variables to understand their distributions and characteristics.
+
+- Age distribution
+- Monthly salary distribution
+- Gender distribution
+- Department distribution
+- Experience-level distribution
+
+### 2️⃣ Bivariate Analysis
+
+Analysed relationships between two variables.
+
+- Department-wise average salary
+- Experience-level-wise average salary
+- Department-wise average performance rating
+- Attendance vs performance rating
+- Department-wise job satisfaction
+
+### 3️⃣ Multivariate Analysis
+
+Examined multiple numerical variables together.
+
+- Experience level vs average age
+- Experience level vs average work experience
+- Experience level vs average monthly salary
+
+### 4️⃣ Correlation Analysis
+
+Used a correlation matrix to identify the strength and direction of relationships between numerical variables.
+
+Key relationships identified:
+
+- Strong positive correlation between Age and Experience.
+- Strong positive correlation between Experience and Monthly Salary.
+- Strong positive correlation between Age and Monthly Salary.
+- Moderate positive correlation between Monthly Salary and Annual Bonus.
+
+## 📊 Data Visualization
+
+A combination of Matplotlib, Seaborn, and Plotly was used to create the following visualizations.
+
+| No. | Visualization | Chart Type | Library |
+|---:|---|---|---|
+| 1 | Age Distribution of Employees | Histogram with KDE | Seaborn |
+| 2 | Monthly Salary Distribution | Histogram with KDE | Seaborn |
+| 3 | Gender Distribution | Count Plot | Seaborn |
+| 4 | Department-wise Employee Count | Bar Chart | Matplotlib |
+| 5 | Department-wise Average Salary | Bar Chart | Seaborn |
+| 6 | Experience Level vs Monthly Salary | Box Plot | Seaborn |
+| 7 | Attendance vs Performance Rating | Scatter Plot | Matplotlib |
+| 8 | Department-wise Average Job Satisfaction | Bar Chart | Matplotlib |
+| 9 | Average Salary by Department and Experience Level | Point Plot | Seaborn |
+| 10 | Performance Rating by Department and Experience Level | Heatmap | Matplotlib |
+| 11 | Monthly Salary vs Years of Experience | Scatter Plot with Regression Line | Seaborn |
+| 12 | Employee Distribution by Employment Status | Pie Chart | Matplotlib |
+| 13 | Training Hours Distribution by Department | Violin Plot | Seaborn |
+| 14 | Year-wise Employee Joining Trend | Line Chart | Plotly |
+| 15 | Monthly Salary Density Distribution | KDE Plot | Plotly |
+| 16 | Department-wise Average Salary Distribution | Treemap | Plotly |
+
+## 🔍 Key Findings So Far
+
+- The IT department has the highest employee count and the highest average monthly salary.
+- Customer Support has the lowest average monthly salary among departments.
+- Senior employees have higher average salaries than employees in other experience levels.
+- Average salary generally increases with work experience.
+- Attendance percentages are similar across different performance ratings.
+- Job satisfaction scores are relatively similar across departments.
+- Age and experience have a strong positive correlation.
+- Employee joining numbers increased during certain years, with 2020 showing the highest joining count in the analysed data.
+- Most employees are active, while resignations account for a larger share of employee exits than terminations.
+
+## 📁 Project Structure
 
 ```text
-hr-employee-performance-salary-analysis/
+Department-wise-Employee-Performance-and-Salary-Analysis/
 │
-├── Dataset/
+├── 📂 Dataset/
+│   └── Department_Wise_Employee_Performance_and_Salary_Analysis.csv
+│
+├── 📂 Notebook/
+│   └── HR_Employee_Analysis.ipynb
+│
+├── 📂 Output/
 │   └── HR_Employee_Analysis_Cleaned_Data.xlsx
-│
-├── Notebooks/
-│   └── Department_Wise_Employee_Analysis.ipynb
 │
 └── README.md
 ```
 
-## 💡 Expected Outcomes
+*Update the file names and folder structure above to match the files you actually upload to GitHub.*
 
-- Improved understanding of HR data quality and preprocessing.
-- Insights into department-wise employee performance.
-- Understanding of salary and bonus distribution.
-- Identification of employee attendance and satisfaction trends.
-- Meaningful visualizations to support HR analysis.
+## 🚀 Conclusion
 
-## 📝 Conclusion
+This project demonstrates the use of Python for HR data cleaning, preprocessing, feature engineering, exploratory data analysis, and visualization.
 
-This project demonstrates the application of Python for HR data cleaning, preprocessing, and analysis. It transforms raw employee data into a structured dataset that can be used to explore workforce trends and support data-driven decision-making.
+The analysis provides insights into employee demographics, salary distribution, experience, performance, attendance, job satisfaction, and workforce trends.
 
----
+It also demonstrates how raw and inconsistent HR data can be transformed into meaningful information to support data-driven HR decision-making.
 
-## 👩‍💻 Project Information
+## 👩‍💻 Author
 
-- **Project Domain:** HR Analytics
-- **Developed Using:** Python
-- **Project Type:** Data Analytics
+**Aparna P.**
+
+Aspiring Data Analyst | Python | SQL | Power BI | Excel
+
+🔗 [GitHub Profile](https://github.com/)
