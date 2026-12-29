@@ -1,8 +1,4 @@
 # 📊 Department-wise Employee Performance and Salary Analysis
-### 🛠️ Tech Stack
-
-`Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Plotly` · `Jupyter Notebook`
-
 
 ## 📌 Project Overview
 
