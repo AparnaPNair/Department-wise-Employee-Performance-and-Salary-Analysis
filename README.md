@@ -1,12 +1,13 @@
 # 📊 Department-wise Employee Performance and Salary Analysis
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?logo=pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-orange" />
-  <img src="https://img.shields.io/badge/Seaborn-Statistical%20Visualization-4C72B0" />
-  <img src="https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?logo=plotly" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
 ## 📌 Project Overview
