@@ -105,9 +105,7 @@ Performed different types of analysis to understand employee data and identify m
 - Examined relationships between numerical variables.
 - Identified strong positive relationships between age, experience and monthly salary.
 
-## 📊 Data Visualizations
-
-## 📊 Data Visualizations
+## 📊 Data Visualizations 
 
 Created 14 visualizations using Matplotlib, Seaborn, and Plotly to explore employee data and identify meaningful patterns.
 
